@@ -24,13 +24,13 @@ public class WindowHandlesPractice {
 		
 		List<String> list = new ArrayList<String>(windowHandles);
 		
-//		String parentWindow = list.get(0);
-//		String childWindow1 = list.get(1);
-//		String childWindow2 = list.get(2);
+		String parentWindow = list.get(0);
+		String childWindow1 = list.get(1);
+		String childWindow2 = list.get(2);
 		
-//		System.out.println(driver.switchTo().window(parentWindow).getTitle());
-//		System.out.println(driver.switchTo().window(childWindow1).getTitle());
-//		System.out.println(driver.switchTo().window(childWindow2).getTitle());
+		System.out.println(driver.switchTo().window(parentWindow).getTitle());
+		System.out.println(driver.switchTo().window(childWindow1).getTitle());
+		System.out.println(driver.switchTo().window(childWindow2).getTitle());
 		
 //		Thread.sleep(3000);	
 //		driver.switchTo().window(childWindow1);
